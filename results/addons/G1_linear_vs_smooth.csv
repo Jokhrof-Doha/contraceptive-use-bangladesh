@@ -1,0 +1,4 @@
+"term","GAM_AIC_linear","GAM_AIC_smooth","delta_AIC","STAR_DIC_linear","STAR_DIC_smooth","delta_DIC"
+"Woman's age",61894.5,61741.2,153.3,61363.5,61202.1,161.4
+"Age at first marriage",61748.9,61741.2,7.7,61221.6,61202.1,19.5
+"Husband's age",61769.9,61741.2,28.7,61237.9,61202.1,35.8

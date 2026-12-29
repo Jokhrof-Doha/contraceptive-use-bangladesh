@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: If you use this work, please cite the conference presentation.
+title: "Nonlinear age effects and district variation in modern contraceptive use in Bangladesh: Bayesian structured additive regression of MICS 2025"
+type: software
+authors:
+  - {family-names: Doha, given-names: Jokhrof Ahmed}
+  - {family-names: Ridika, given-names: Anika Afrin}
+  - {family-names: Alam, given-names: Sanjidul}
+  - {family-names: Pranto, given-names: Md. Mahmudul Hasan}
+repository-code: https://github.com/Jokhrof-Doha/contraceptive-use-bangladesh
+preferred-citation:
+  type: conference-paper
+  title: "Nonlinear age effects and district variation in modern contraceptive use in Bangladesh: Bayesian structured additive regression of MICS 2025"
+  authors:
+    - {family-names: Doha, given-names: Jokhrof Ahmed}
+    - {family-names: Ridika, given-names: Anika Afrin}
+    - {family-names: Alam, given-names: Sanjidul}
+    - {family-names: Pranto, given-names: Md. Mahmudul Hasan}
+  collection-title: "Abstract Book, 2nd International Conference of Physical Sciences (ICPS 2026)"
+  conference:
+    name: "2nd International Conference of Physical Sciences (ICPS 2026)"
+    city: Sylhet
+    country: BD
+    date-start: 2026-12-10
+    date-end: 2026-12-12
+  year: 2026
+  month: 12
+  start: 569
+  notes: "Paper 286, oral presentation"

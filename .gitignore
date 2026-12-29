@@ -1,0 +1,14 @@
+# Survey microdata and saved model objects (they contain individual records)
+data/*
+!data/README.md
+*.sav
+*.RData
+*.rds
+.Rhistory
+.Rproj.user/
+
+# Rebuilt by the scripts
+results/bgd_districts.graph
+results/table3_logistic_aOR.csv
+results/addons/D2_age_x_agemarriage_surface.png
+results/*.pdf

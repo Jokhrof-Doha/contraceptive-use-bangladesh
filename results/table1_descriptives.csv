@@ -1,0 +1,77 @@
+"Variable","n","pct","mCPR"
+"Age (years)",NA,NA,NA
+"  15-19",4214,8.1,44.6
+"  20-24",8284,15.8,52.9
+"  25-29",9036,17.5,56.1
+"  30-39",17705,33.5,61.5
+"  40-49",13222,25.1,48.8
+"Age at first marriage",NA,NA,NA
+"  <15",11640,22.1,55.8
+"  15-17",20956,40,56.3
+"  18-19",10077,19.2,53.7
+"  20-24",8008,15.3,51.5
+"  25+",1780,3.5,46.5
+"Age at first birth",NA,NA,NA
+"  No birth",5176,10.1,22.5
+"  <15",2142,4,57.4
+"  15-19",26134,49.6,59.8
+"  20-24",15117,28.8,57.6
+"  25+",3892,7.5,51
+"Husband's age",NA,NA,NA
+"  <25",3335,6.4,48.9
+"  25-29",6406,12.3,52.8
+"  30-39",16360,31.3,56.8
+"  40-49",15999,30.4,60.1
+"  50+",10335,19.6,45.9
+"Religion (household head)",NA,NA,NA
+"  Islam",46757,91.3,54
+"  Hinduism",4676,8,60.9
+"  Other",1028,0.6,62.6
+"Ethnicity (household head)",NA,NA,NA
+"  Bengali",51285,99.4,54.6
+"  Other",1176,0.6,63.1
+"Number of living children",NA,NA,NA
+"  0",5381,10.5,22.3
+"  1",12093,23.3,49.6
+"  2",19027,36,61.6
+"  3+",15960,30.2,61.5
+"Desire for more children",NA,NA,NA
+"  Wants more",12874,25.5,43.6
+"  Wants no more",29259,55.7,65.2
+"  Undecided",7406,13.5,51.5
+"  Infecund",2845,5.2,4.8
+"Residence",NA,NA,NA
+"  Rural",38066,69.9,53.6
+"  Urban",14395,30.1,57
+"Wealth quintile",NA,NA,NA
+"  Poorest",10954,17.8,61.2
+"  Second",11234,19.6,56.7
+"  Middle",10974,20.6,52.9
+"  Fourth",10142,21.2,52.8
+"  Richest",9157,20.8,50.7
+"Woman's education",NA,NA,NA
+"  None/pre-primary",5991,11.1,52.9
+"  Primary",11364,21.4,57.6
+"  Secondary",25534,48.8,55.1
+"  Higher secondary+",9560,18.7,50.9
+"Household head's education",NA,NA,NA
+"  None/pre-primary",14606,27.1,53.1
+"  Primary",14664,27.5,57.6
+"  Secondary",15585,30.1,53
+"  Higher secondary+",7584,15.2,55.1
+"Owns a mobile phone",NA,NA,NA
+"  No",13196,23.9,58.3
+"  Yes",39260,76.1,53.5
+"Used internet (last 3 months)",NA,NA,NA
+"  No",29010,53.2,58.5
+"  Yes",23438,46.8,50.2
+"Division",NA,NA,NA
+"  Dhaka",11730,26.6,55.3
+"  Barishal",4587,5.3,54.2
+"  Chattogram",9953,20,46.1
+"  Khulna",7729,11.3,53.5
+"  Mymensingh",2856,7.3,60.5
+"  Rajshahi",6028,13,57.9
+"  Rangpur",6402,11,65
+"  Sylhet",3176,5.5,48.8
+"Total",52461,100,54.6
